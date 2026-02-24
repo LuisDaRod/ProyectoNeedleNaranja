@@ -1,0 +1,16 @@
+{
+  "sceneName": "Uhhhhhhh",
+  "meta": null,
+  "absolutePath": "https://localhost:3000",
+  "deployOnly": false,
+  "needleEditor": null,
+  "allowHotReload": true,
+  "generator": "Unity 6000.0.67f1, Needle Engine Integration @4.13.1",
+  "gzip": false,
+  "developmentBuild": false,
+  "license": {
+    "team": "org_2u7m9717tvmn"
+  },
+  "facebookInstantGames": null,
+  "useRapier": true
+}
